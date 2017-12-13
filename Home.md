@@ -1,1 +1,1 @@
-Welcome to the guncoin wiki!
+**Guncoin** (GUN) is a virtual currency that began out of a love and appreciation of firearms, computing and investing when Altcoins were in their infancy.  That, along with extensive experience buying and selling firearms via online auctions such as Gunbroker.com, prompted the Guncoin Team to come up with a better, faster and cheaper payment solution that could easily be adopted for all to use.  Thus, Guncoin was born.
